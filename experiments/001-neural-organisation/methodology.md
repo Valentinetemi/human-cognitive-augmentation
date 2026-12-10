@@ -1,0 +1,2 @@
+# Proposed methodology
+Compare degree-12 local ring and degree-preserving randomized graphs with N=120. Use 20 paired seeds, loads 1, 3, 6, 12, 20 cues per pattern, and 20% bit corruption. Match patterns, corruption and update order across topologies. Stop at convergence or 30 sweeps. Report paired seed-level uncertainty, initial cue accuracy, exact recall, bit accuracy and sweeps. Extend to small-world and modular graphs only after baseline reproduction. No biological or learning-rate claims.
