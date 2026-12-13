@@ -7,10 +7,10 @@ Independent research exploring computational neuroscience, neural decoding and n
 - Perception, imagination and recall
 - Memory retention and selective retrieval
 - Accelerated learning
-- Evidence-constrained imagery reconstruction
+
 
 ## Current focus
 [Experiment 001 — Neural organisation](experiments/001-neural-organisation/README.md)
 
 ## Research standards
-Separate hypotheses from findings; preserve reproducible configurations, seeds and raw results; report negative results and uncertainty. Artificial neural networks are simplified models, not evidence of biological cognitive enhancement. Human research requires appropriate ethics review and consent.
+Separate hypotheses from findings; preserve reproducible configurations, seeds and raw results; report negative results and uncertainty. Artificial neural networks are simplified models, not evidence of biological cognitive enhancement. Human research requires appropriate ethics review and consent
