@@ -33,3 +33,9 @@ print("Recall with one memory:", np.sign(h_one))
 
 print("Input to each neuron:", h)
 print("After one update:", next_state)
+
+#Note: Storing a second memory interfered with the retrieval of the first memory
+#  from a corrupted cue. However, the original memory remained
+# stable when its exact pattern was supplied. This suggests that 
+# unsuccessful retrieval does not necessarily mean that the stored 
+# memory has been destroyed.
