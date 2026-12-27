@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -55,5 +57,5 @@ for ax, (title, killer) in zip(axes, [("Kill connections", kill_connections),
     ax.set_title(title); ax.set_xlabel("fraction removed"); ax.grid(alpha=.3)
 axes[0].set_ylabel("recall overlap (1 = perfect)")
 axes[1].legend(fontsize=7)
-plt.tight_layout(); plt.savefig("dying_connections.png", dpi=150)
+plt.tight_layout(); plt.savefig(Path(__file__).resolve().parents[1] / "results" / "dying_connections.png", dpi=150)
 print("saved dying_connections.png")
